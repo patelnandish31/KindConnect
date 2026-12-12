@@ -1,0 +1,84 @@
+Auth_Service Info
+
+{
+  "email": "donor@test.com",
+  "password": "password123",
+  "role": "DONOR"
+}
+
+{
+  "email": "donor1@test.com",
+  "password": "password1123",
+  "role": "DONOR"
+}
+
+{
+  "email": "donor2@test.com",
+  "password": "password7751",
+  "role": "DONOR"
+}
+
+{
+  "email": "ngo@test1.com",
+  "password": "password222",
+  "role" : "NGO"
+}
+
+{
+  "email": "ngo@test2.com",
+  "password": "password2222",
+  "role" : "NGO"
+}
+
+{
+  "email": "driver@test1.com",
+  "password": "password333",
+  "role" : "DRIVER"
+}
+
+{
+  "email": "driver@test2.com",
+  "password": "password333",
+  "role" : "DRIVER"
+}
+
+{
+  "email": "driver@test3.com",
+  "password": "password333",
+  "role" : "DRIVER"
+}
+
+profiles/donor
+{
+
+  "name": "krish Patel",
+  "phone": "9537694516",
+  "address": "Kiran Chowk, Surat",
+  "city": "Ahmedabad"
+}
+
+profiles/ngo
+
+{
+
+  "ngoName": "Helping Hands Foundation",
+  "registrationNumber": "NGO-REG-1234",
+  "contactperson": "Amit Shah",
+  "phone": "8888888888",
+  "address": "Satellite, Ahmedabad",
+  "city": "Ahmedabad"
+}
+
+profile/driver
+
+{
+
+  "name": "Ramesh Kumar",
+  "phone": "7777777777",
+  "vehicleType": "VAN",
+  "vehicleNumber": "GJ01AB1234",
+  "licenseNumber": "DL-123456789"
+}
+
+http://localhost:8082/profiles/driver/availability?available=false
+// To make driver not available.
