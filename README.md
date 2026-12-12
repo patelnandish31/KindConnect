@@ -123,14 +123,3 @@ npm run dev
 
 ---
 
-## 👨‍💻 Authors
-
-**Het Sonani**
-GitHub: https://github.com/sonanihet2410
-
-**Yagnik Pansheriya**
-GitHub: https://github.com/yagnik1505
-=======
-# KindConnect
-Smart Charity Donation Distribution System
->>>>>>> d0d5ce0cd43c990b143564f22ee61e8b424cbe0a
