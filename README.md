@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌟 KindConnect – Smart Charity Donation Distribution System
 
 A microservices-based platform that connects **Donors, NGOs, and Drivers** to streamline charity donation management and ensure transparent resource distribution.
@@ -129,3 +130,7 @@ GitHub: https://github.com/sonanihet2410
 
 **Yagnik Pansheriya**
 GitHub: https://github.com/yagnik1505
+=======
+# KindConnect
+Smart Charity Donation Distribution System
+>>>>>>> d0d5ce0cd43c990b143564f22ee61e8b424cbe0a
